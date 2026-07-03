@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⛏️ MineCards_Trivia ⛏️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hud-minecraft">
+        <h1>⛏️ MineCards Trivia </h1>
+        <p>Clique no card para girar. Use os botões abaixo para marcar seu progresso!</p>
+        
+        <div class="placar">
+            <span class="xp-label">XP Acertos: <span id="xp-pontos">0</span></span>
+            <span class="fome-label">Erros: <span id="fome-pontos">0</span></span>
+        </div>
+    </header>
+
+    <main class="grid-cards">
+        
+        <div class="flashcard" onclick="virarCard(this)">
+            <div class="corpo-card">
+                <div class="face frente">
+                    <span class="tag-categoria-mine c-sobrevivencia">SOBREVIVÊNCIA</span>
+                    <p>Qual ferramenta é absolutamente necessária para minerar Diamante?</p>
+                    <span class="piscar-mine">CLIQUE PARA VIRAR</span>
+                </div>
+                <div class="face verso">
+                    <span class="tag-resposta-mine">RESPOSTA</span>
+                    <p>Uma picareta de <strong>Ferro</strong> ou de <strong>Diamante</strong>!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flashcard" onclick="virarCard(this)">
+            <div class="corpo-card">
+                <div class="face frente">
+                    <span class="tag-categoria-mine c-mobs">MOBS</span>
+                    <p>Qual mob do Nether explode e atira bolas de fogo que você pode rebater?</p>
+                    <span class="piscar-mine">CLIQUE PARA VIRAR</span>
+                </div>
+                <div class="face verso">
+                    <span class="tag-resposta-mine">RESPOSTA</span>
+                    <p>O <strong>Ghast</strong>!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flashcard" onclick="virarCard(this)">
+            <div class="corpo-card">
+                <div class="face frente">
+                    <span class="tag-categoria-mine c-crafting">CRAFTING</span>
+                    <p>Quantas barras de ferro são necessárias para criar uma Bigorna (Anvil)?</p>
+                    <span class="piscar-mine">CLIQUE PARA VIRAR</span>
+                </div>
+                <div class="face verso">
+                    <span class="tag-resposta-mine">RESPOSTA</span>
+                    <p>São necessários 3 blocos de ferro e 4 barras (Total: <strong>31 barras de ferro</strong>)!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flashcard" onclick="virarCard(this)">
+            <div class="corpo-card">
+                <div class="face frente">
+                    <span class="tag-categoria-mine c-dimensoes">DIMENSÕES</span>
+                    <p>Como se chama a dimensão sombria onde moram os Endermen e o Ender Dragon?</p>
+                    <span class="piscar-mine">CLIQUE PARA VIRAR</span>
+                </div>
+                <div class="face verso">
+                    <span class="tag-resposta-mine">RESPOSTA</span>
+                    <p><strong>The End</strong> (O Fim)!</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="controles-mine">
+        <button class="btn-mine btn-creeper" onclick="marcarResposta('errado')">💥 ERREI</button>
+        <button class="btn-mine btn-esmeralda" onclick="marcarResposta('certo')">🟩 ACERTEI</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
